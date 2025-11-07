@@ -1,0 +1,15 @@
+[package]
+name = "ffmpeg-yuv-iterators"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ffmpeg-next= "^7.1"
+
+[dev-dependencies]
+# for yuv_monochrome_filter example
+ez-ffmpeg= "^0.5.3"
+
+[[example]]
+name = "yuv-monochrome-filter"
+path = "examples/yuv_monochrome_filter/main.rs"
